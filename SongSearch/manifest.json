@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "slug": "SongSearch",
+  "name": "歌曲速查",
+  "version": "1.0.0",
+  "min_nicencm_version": "0.15.0",
+  "description": "手动搜索歌曲并翻页，演示异步请求、空结果与错误处理。",
+  "injects": { "Main": [{ "file": "main.js" }] }
+}
