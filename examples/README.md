@@ -2,14 +2,14 @@
 
 在 Windows 版 [NiceNCM](https://github.com/Asumiv/NiceNCM) 中运行的四个独立示例。推荐从「正在听」开始。打开插件设置就能看见结果，无需编译客户端。
 
-[中文 SDK 手册](SDK.md) · [下载 NiceNCM](https://github.com/Asumiv/NiceNCM/releases/latest) · [反馈问题](https://github.com/Asumiv/NiceNCM-Examples/issues)
+[插件市场](../README.md) · [中文 SDK 手册](SDK.md) · [下载 NiceNCM](https://github.com/Asumiv/NiceNCM/releases/latest) · [反馈问题](https://github.com/Asumiv/NiceNCM-Plugins/issues)
 
 | 示例与源码 | 可以学到什么 | 额外权限 | 安装包 |
 | --- | --- | --- | --- |
-| [正在听](TrackPanel/main.js) | 显示当前曲目、订阅切歌、记住显示选项、清理订阅 | 无 | [TrackPanel.zip](https://github.com/Asumiv/NiceNCM-Examples/raw/refs/heads/main/packages/TrackPanel.zip) |
-| [歌曲速查](SongSearch/main.js) | 手动搜索、加载下一页、处理空结果和请求乱序 | 无，搜索会联网 | [SongSearch.zip](https://github.com/Asumiv/NiceNCM-Examples/raw/refs/heads/main/packages/SongSearch.zip) |
-| [插件自检](ApiDemo/main.js) | 文件读写、目录监听、原生接口、跨插件调用 | 手动授权 fs、native | [ApiDemo.zip](https://github.com/Asumiv/NiceNCM-Examples/raw/refs/heads/main/packages/ApiDemo.zip) |
-| [Minimal Studio](ThemeDemo/main.js) | 注册主题、设置配色、播放喜欢的音乐、查看本月统计 | 无，曲库需要登录 | [ThemeDemo.zip](https://github.com/Asumiv/NiceNCM-Examples/raw/refs/heads/main/packages/ThemeDemo.zip) |
+| [正在听](TrackPanel/main.js) | 显示当前曲目、订阅切歌、记住显示选项、清理订阅 | 无 | [TrackPanel.zip](https://github.com/Asumiv/NiceNCM-Plugins/raw/refs/heads/main/examples/packages/TrackPanel.zip) |
+| [歌曲速查](SongSearch/main.js) | 手动搜索、加载下一页、处理空结果和请求乱序 | 无，搜索会联网 | [SongSearch.zip](https://github.com/Asumiv/NiceNCM-Plugins/raw/refs/heads/main/examples/packages/SongSearch.zip) |
+| [插件自检](ApiDemo/main.js) | 文件读写、目录监听、原生接口、跨插件调用 | 手动授权 fs、native | [ApiDemo.zip](https://github.com/Asumiv/NiceNCM-Plugins/raw/refs/heads/main/examples/packages/ApiDemo.zip) |
+| [Minimal Studio](ThemeDemo/main.js) | 注册主题、设置配色、播放喜欢的音乐、查看本月统计 | 无，曲库需要登录 | [ThemeDemo.zip](https://github.com/Asumiv/NiceNCM-Plugins/raw/refs/heads/main/examples/packages/ThemeDemo.zip) |
 
 ## 安装第一个插件
 
@@ -40,4 +40,4 @@ node --test test.mjs
 - [插件自检的权限说明](ApiDemo/README.md) · [第三方主题的安装方法](ThemeDemo/README.md)
 - [NiceNCM 宿主开发指南](https://github.com/Asumiv/NiceNCM/blob/main/docs/development.md) · [主项目插件指南](https://github.com/Asumiv/NiceNCM/blob/main/plugins/README.md)
 
-本项目遵循 [AGPL-3.0-only](https://github.com/Asumiv/NiceNCM-Examples/blob/main/LICENSE)。
+本目录中的示例遵循 [AGPL-3.0-only](LICENSE)。
