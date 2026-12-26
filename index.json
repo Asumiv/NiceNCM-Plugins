@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-26T15:02:36+00:00",
+  "plugins": [
+    {
+      "slug": "ApiDemo",
+      "name": "插件自检",
+      "version": "1.0.1",
+      "description": "在插件设置中检查文件读写、目录监听和原生接口。仅使用独立的临时文件。",
+      "permissions": [
+        "fs",
+        "native"
+      ],
+      "min_nicencm_version": null,
+      "category": "tools",
+      "tags": [
+        "开发",
+        "自检",
+        "权限"
+      ],
+      "author": "Asumiv",
+      "repository": "Asumiv/NiceNCM-Examples",
+      "release": {
+        "tag": "994543238d3e1998f56cd45219f03f89f2dfff89",
+        "asset": "ApiDemo.zip",
+        "sha256": "84adda197e724332552a16b0f854ab3351dc0c8209796c729b6799a7fcf0025f",
+        "size": 2282
+      },
+      "changelog": "首次收录官方 SDK 示例。"
+    },
+    {
+      "slug": "SongSearch",
+      "name": "歌曲速查",
+      "version": "1.0.0",
+      "min_nicencm_version": "0.15.0",
+      "description": "手动搜索歌曲并翻页，演示异步请求、空结果与错误处理。",
+      "permissions": [],
+      "category": "tools",
+      "tags": [
+        "搜索",
+        "歌曲"
+      ],
+      "author": "Asumiv",
+      "repository": "Asumiv/NiceNCM-Examples",
+      "release": {
+        "tag": "994543238d3e1998f56cd45219f03f89f2dfff89",
+        "asset": "SongSearch.zip",
+        "sha256": "2058f07d55a9f32b6bf4df13221ddd00539e06f9704538fa871620def1ca19d2",
+        "size": 1557
+      },
+      "changelog": "首次收录官方 SDK 示例。"
+    },
+    {
+      "name": "ThemeDemo · 极简主题示例",
+      "slug": "ThemeDemo",
+      "version": "1.0.0",
+      "min_nicencm_version": "0.15.0",
+      "description": "演示如何使用 NiceNCM 公开 SDK v1.0 注册、配置并挂载第三方主题界面。",
+      "permissions": [],
+      "category": "theme",
+      "tags": [
+        "极简",
+        "主题"
+      ],
+      "author": "Asumiv",
+      "repository": "Asumiv/NiceNCM-Examples",
+      "release": {
+        "tag": "994543238d3e1998f56cd45219f03f89f2dfff89",
+        "asset": "ThemeDemo.zip",
+        "sha256": "cd2c9b3d53a060636b1f422eb6a2db1991dd4224bc1c0ea87967af2276f08eb8",
+        "size": 3780
+      },
+      "changelog": "首次收录官方 SDK 示例。"
+    },
+    {
+      "slug": "TrackPanel",
+      "name": "正在听",
+      "version": "1.0.0",
+      "min_nicencm_version": "0.15.0",
+      "description": "在插件设置中查看当前歌曲，演示订阅、配置保存与卸载清理。",
+      "permissions": [],
+      "category": "playback",
+      "tags": [
+        "歌曲",
+        "正在播放"
+      ],
+      "author": "Asumiv",
+      "repository": "Asumiv/NiceNCM-Examples",
+      "release": {
+        "tag": "994543238d3e1998f56cd45219f03f89f2dfff89",
+        "asset": "TrackPanel.zip",
+        "sha256": "0ab4a8f7a5e79d0bae99c5803f94ccb5f0ab49888a8f3ffef773cc201768d63d",
+        "size": 1239
+      },
+      "changelog": "首次收录官方 SDK 示例。"
+    }
+  ],
+  "revoked": []
+}

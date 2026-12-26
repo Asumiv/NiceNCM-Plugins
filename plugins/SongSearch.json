@@ -1,0 +1,22 @@
+{
+  "slug": "SongSearch",
+  "name": "歌曲速查",
+  "version": "1.0.0",
+  "min_nicencm_version": "0.15.0",
+  "description": "手动搜索歌曲并翻页，演示异步请求、空结果与错误处理。",
+  "permissions": [],
+  "category": "tools",
+  "tags": [
+    "搜索",
+    "歌曲"
+  ],
+  "author": "Asumiv",
+  "repository": "Asumiv/NiceNCM-Examples",
+  "release": {
+    "tag": "994543238d3e1998f56cd45219f03f89f2dfff89",
+    "asset": "SongSearch.zip",
+    "sha256": "2058f07d55a9f32b6bf4df13221ddd00539e06f9704538fa871620def1ca19d2",
+    "size": 1557
+  },
+  "changelog": "首次收录官方 SDK 示例。"
+}

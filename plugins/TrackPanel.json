@@ -1,0 +1,22 @@
+{
+  "slug": "TrackPanel",
+  "name": "正在听",
+  "version": "1.0.0",
+  "min_nicencm_version": "0.15.0",
+  "description": "在插件设置中查看当前歌曲，演示订阅、配置保存与卸载清理。",
+  "permissions": [],
+  "category": "playback",
+  "tags": [
+    "歌曲",
+    "正在播放"
+  ],
+  "author": "Asumiv",
+  "repository": "Asumiv/NiceNCM-Examples",
+  "release": {
+    "tag": "994543238d3e1998f56cd45219f03f89f2dfff89",
+    "asset": "TrackPanel.zip",
+    "sha256": "0ab4a8f7a5e79d0bae99c5803f94ccb5f0ab49888a8f3ffef773cc201768d63d",
+    "size": 1239
+  },
+  "changelog": "首次收录官方 SDK 示例。"
+}

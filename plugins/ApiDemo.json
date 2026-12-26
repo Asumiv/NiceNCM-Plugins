@@ -1,0 +1,26 @@
+{
+  "slug": "ApiDemo",
+  "name": "插件自检",
+  "version": "1.0.1",
+  "description": "在插件设置中检查文件读写、目录监听和原生接口。仅使用独立的临时文件。",
+  "permissions": [
+    "fs",
+    "native"
+  ],
+  "min_nicencm_version": null,
+  "category": "tools",
+  "tags": [
+    "开发",
+    "自检",
+    "权限"
+  ],
+  "author": "Asumiv",
+  "repository": "Asumiv/NiceNCM-Examples",
+  "release": {
+    "tag": "994543238d3e1998f56cd45219f03f89f2dfff89",
+    "asset": "ApiDemo.zip",
+    "sha256": "84adda197e724332552a16b0f854ab3351dc0c8209796c729b6799a7fcf0025f",
+    "size": 2282
+  },
+  "changelog": "首次收录官方 SDK 示例。"
+}

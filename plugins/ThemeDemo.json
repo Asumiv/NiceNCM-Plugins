@@ -1,0 +1,22 @@
+{
+  "name": "ThemeDemo · 极简主题示例",
+  "slug": "ThemeDemo",
+  "version": "1.0.0",
+  "min_nicencm_version": "0.15.0",
+  "description": "演示如何使用 NiceNCM 公开 SDK v1.0 注册、配置并挂载第三方主题界面。",
+  "permissions": [],
+  "category": "theme",
+  "tags": [
+    "极简",
+    "主题"
+  ],
+  "author": "Asumiv",
+  "repository": "Asumiv/NiceNCM-Examples",
+  "release": {
+    "tag": "994543238d3e1998f56cd45219f03f89f2dfff89",
+    "asset": "ThemeDemo.zip",
+    "sha256": "cd2c9b3d53a060636b1f422eb6a2db1991dd4224bc1c0ea87967af2276f08eb8",
+    "size": 3780
+  },
+  "changelog": "首次收录官方 SDK 示例。"
+}
