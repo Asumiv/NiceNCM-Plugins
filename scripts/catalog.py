@@ -42,7 +42,7 @@ def validate(p, filename):
           matches(VERSION, p["min_nicencm_version"])), "version")
     check(p["category"] in ("theme", "lyrics", "playback", "tools", "other"), "category")
     check(isinstance(p["tags"], list) and len(p["tags"]) <= 8 and
-          all(matches(r"[^\x00-\x1f]{1,20}", t) for t in p["tags"]), "tags")
+          all(matches(r"[^\x00-\x1f\u202a-\u202e\u2066-\u2069]{1,20}", t) and t.strip() for t in p["tags"]), "tags")
     perms = p["permissions"]
     check(isinstance(perms, list) and len(set(perms)) == len(perms) and set(perms) <= {"fs", "native"}, "permissions")
     repo, r = p["repository"], p["release"]
@@ -77,7 +77,7 @@ def verify(p, data):
                   f.compress_type in (0, 8) and not f.flag_bits & 1, "unsupported file or duplicate path")
             names.add(f.filename.lower())
         m = json.loads(archive.read("manifest.json").decode("utf-8-sig"))
-        check(m.get("manifest_version") == 1 and all(m.get(k) == p[k] for k in
+        check(type(m.get("manifest_version")) is int and m["manifest_version"] == 1 and all(m.get(k) == p[k] for k in
               ("name", "slug", "version", "description", "min_nicencm_version")) and
               m.get("permissions", []) == p["permissions"], "manifest mismatch")
         entries = m["injects"]["Main"]
@@ -96,7 +96,7 @@ def generate():
     previous = {p["slug"].lower(): p for p in json.loads(old.read_text("utf8"))["plugins"]} if old.exists() else {}
     items = {}
     for path in sorted((ROOT / "plugins").glob("*.json")):
-        print(path.name, flush=True)
+        print("Checking", repr(path.name), flush=True)
         check(not path.is_symlink() and path.stat().st_size <= 8192, "invalid listing file")
         p = json.loads(path.read_text("utf8"))
         url = validate(p, path.name)
@@ -120,8 +120,7 @@ def generate():
         items[key] = p
     revoked = json.loads((ROOT / "revoked.json").read_text("utf8"))
     check(isinstance(revoked, list) and all(matches("[a-f0-9]{64}", h) for h in revoked), "revoked hashes")
-    check(set(previous) - set(items) <= {k for k, v in previous.items() if v["release"]["sha256"] in revoked},
-          "revoke old package before removal")
+    check(set(previous) <= set(items), "keep existing slugs and revoke packages via revoked.json")
     result = dict(schema_version=1, updated_at=datetime.now(timezone.utc).isoformat(timespec="seconds"),
                   plugins=list(items.values()), revoked=revoked)
     output = (json.dumps(result, ensure_ascii=False, indent=2) + "\n").encode()
