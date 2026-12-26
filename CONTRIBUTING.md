@@ -1,5 +1,9 @@
 # 上架与更新
 
+第三方插件请按下方流程提交市场条目。修改[官方示例](examples/)或 [SDK 中文手册](examples/SDK.md) 可直接向本仓库提交 PR。只改文档时，无需重新打包或修改索引。
+
+## 第三方插件
+
 1. 按 [SDK 文档](examples/SDK.md) 开发插件，在客户端验证安装、加载、卸载和重启。
 2. 将 manifest.json 和全部入口 JS 放在压缩包根目录，使用 ZIP 格式，后缀 .plugin 或 .zip。只接受清单与入口 JS，最多 256 个文件，压缩后不超过 8 MiB、解压后不超过 16 MiB。不要附加二进制、链接或加密文件。
 3. 将安装包上传到自己的公开 GitHub Release。可用 PowerShell 的 Get-FileHash 和 Get-Item 获取 SHA256 和字节数。
@@ -34,4 +38,8 @@
 
 ## 维护官方示例
 
-在仓库根目录运行 `node --test examples/test.mjs` 和 `.\examples\pack.ps1`。先提交并推送示例源码与对应的 ZIP，再更新 `plugins/` 中的条目。官方示例的 `repository` 固定为 `Asumiv/NiceNCM-Plugins`，`release.tag` 填写包含安装包的完整 40 位提交 SHA，`release.asset` 为 `<slug>.zip`。校验器从该提交的 `examples/packages/` 下载并核对安装包。
+1. 修改 `examples/<slug>/` 中的代码，更新清单版本。在仓库根目录运行 `node --test examples/test.mjs` 和 `.\examples\pack.ps1`。
+2. 按[主仓库的验证步骤](https://github.com/Asumiv/NiceNCM/blob/main/docs/verification.md#官方插件示例)检查 ZIP 与源码是否一致，并测试导入和卸载。将源码及对应的 ZIP 一起合入 `main`。
+3. 再提交 `plugins/<slug>.json`。保留 `repository` 为 `Asumiv/NiceNCM-Plugins`，在 `release.tag` 填入包含安装包的完整 40 位提交 SHA，`release.asset` 填写 `<slug>.zip`。同步版本、字节数、SHA256 和更新说明。
+
+校验器从指定提交的 `examples/packages/` 下载 ZIP。市场始终使用索引指定的版本，示例页的手动下载链接则指向 `main` 上的安装包。

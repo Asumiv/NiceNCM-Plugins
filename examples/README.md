@@ -25,17 +25,18 @@
 1. 将 [TrackPanel](TrackPanel/) 复制到 `cloudmusic.exe` 所在目录下的 `NiceNCM/Plugins/MyFirstPlugin/`。确保目录里直接包含 `manifest.json` 和 `main.js`。
 2. 用 UTF-8 保存文件。将清单的 `slug` 改为 `MyFirstPlugin`，并为 `name` 设置新名称。修改 `main.js` 中的歌名显示逻辑。
 3. 在插件管理中点击「重新扫描」，打开新插件的设置验证结果。开发时可以勾选「自动重载变更」。同一标识只保留一个目录或压缩包。
-4. 打包时把清单和入口脚本直接放在 ZIP 根目录。也可以在本目录的 PowerShell 中运行下列命令，分别生成各个示例的安装包。
+4. 打包自己的插件时，把清单和入口脚本直接放在 ZIP 根目录。要重新生成本仓库的示例包，请在 `NiceNCM-Plugins` 根目录打开 PowerShell，运行以下命令。
 
 ```powershell
-node --test test.mjs
-.\pack.ps1
+node --test examples/test.mjs
+.\examples\pack.ps1
 ```
 
-测试使用 Node.js 内置测试工具和模拟的宿主对象，打包使用 Windows PowerShell 或 PowerShell 7。两者都无需安装 npm 依赖。打包脚本读取当前目录下带清单的子目录，输出到 `packages/`，只收录清单及声明的同层入口脚本。
+测试使用 Node.js 内置测试工具和模拟的宿主对象，打包使用 Windows PowerShell 或 PowerShell 7。两者都无需安装 npm 依赖。打包脚本读取 `examples/` 下带清单的子目录，输出到 `examples/packages/`，只收录清单及声明的同层入口脚本。
 
 ## 下一步
 
+- [发布自己的插件](../CONTRIBUTING.md) · [维护官方示例](../CONTRIBUTING.md#维护官方示例)
 - [正在听的练习](TrackPanel/README.md) · [歌曲速查的分页示例](SongSearch/README.md)
 - [插件自检的权限说明](ApiDemo/README.md) · [第三方主题的安装方法](ThemeDemo/README.md)
 - [NiceNCM 宿主开发指南](https://github.com/Asumiv/NiceNCM/blob/main/docs/development.md) · [主项目插件指南](https://github.com/Asumiv/NiceNCM/blob/main/plugins/README.md)

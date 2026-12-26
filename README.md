@@ -1,11 +1,14 @@
 # NiceNCM 插件市场
 
-[打开 NiceNCM](https://github.com/Asumiv/NiceNCM) → Ctrl + Shift + P → 插件市场。在这里可以搜索、安装和手动更新插件。权限和设置在「插件管理」中调整。
+这里集中维护 [NiceNCM](https://github.com/Asumiv/NiceNCM) 的插件索引、官方示例和 SDK 中文手册。
+
+- **手动安装**　从[官方示例表格](examples/README.md)下载单个 ZIP，按 `Ctrl + Shift + P` 打开「插件管理」，拖入文件即可。v0.15.3 用户可用这种方式安装示例。
+- **通过市场安装**　使用带「插件市场」的版本时，按 `Ctrl + Shift + P` 打开市场，搜索插件并确认安装或更新。到「插件管理」调整权限和设置。
 
 - [上架指南](CONTRIBUTING.md) · [插件列表](plugins/) · [客户端索引](index.json) · [官方示例与安装包](examples/) · [SDK 文档](examples/SDK.md)
 - 第三方插件由开发者在 GitHub Releases 分发。官方示例的源码、安装包和 [AGPL-3.0-only 许可证](examples/LICENSE) 位于本仓库的 `examples/` 目录。
 - 插件与客户端页面共享执行环境。请检查来源和代码。SHA256 一致只表示下载内容与收录包一致。
-- 发现问题请提交 Issue，附上插件名、版本与复现方法。请勿提交账号信息、Cookie 或令牌。
+- 示例、下载或索引问题请在[插件仓库反馈](https://github.com/Asumiv/NiceNCM-Plugins/issues)，宿主加载或 SDK 问题请在[主仓库反馈](https://github.com/Asumiv/NiceNCM/issues)。请附上插件名、版本与复现方法，隐去账号信息、Cookie 或令牌。
 
 ## 开发插件
 

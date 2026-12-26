@@ -15,6 +15,8 @@
 
 ## 如何安装试用
 
+> 已发布的 v0.15.3 可以显示主题卡片，但无法切换到第三方主题。请使用包含[主题切换修复](https://github.com/Asumiv/NiceNCM/commit/dfbbfa93491e0d151ff4ba0da18938a2b5c7c5b3)的版本，或按[主仓库说明](https://github.com/Asumiv/NiceNCM#从源码构建)构建。
+
 1. 使用 NiceNCM v0.15.0 或更高版本，按[安装指南](../README.md)取得 `ThemeDemo.zip`；
 2. 在网易云音乐中按 `Ctrl + Shift + P` 打开「控制中心 → 插件管理」，将 `ThemeDemo.zip` 拖入导入区或点击「选择插件包…」一键导入；
 3. 切到「控制中心 → 主题界面」，点击新增的 **Minimal Studio** 卡片即可切换体验。
