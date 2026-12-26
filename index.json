@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T15:17:33+00:00",
+  "updated_at": "2026-12-26T15:18:09+00:00",
   "plugins": [
     {
       "slug": "ApiDemo",
@@ -19,9 +19,9 @@
         "权限"
       ],
       "author": "Asumiv",
-      "repository": "Asumiv/NiceNCM-Examples",
+      "repository": "Asumiv/NiceNCM-Plugins",
       "release": {
-        "tag": "994543238d3e1998f56cd45219f03f89f2dfff89",
+        "tag": "2eda33fdc2ba22723941e5ee9e4b5ff0a07fa9a2",
         "asset": "ApiDemo.zip",
         "sha256": "84adda197e724332552a16b0f854ab3351dc0c8209796c729b6799a7fcf0025f",
         "size": 2282
@@ -41,9 +41,9 @@
         "歌曲"
       ],
       "author": "Asumiv",
-      "repository": "Asumiv/NiceNCM-Examples",
+      "repository": "Asumiv/NiceNCM-Plugins",
       "release": {
-        "tag": "994543238d3e1998f56cd45219f03f89f2dfff89",
+        "tag": "2eda33fdc2ba22723941e5ee9e4b5ff0a07fa9a2",
         "asset": "SongSearch.zip",
         "sha256": "2058f07d55a9f32b6bf4df13221ddd00539e06f9704538fa871620def1ca19d2",
         "size": 1557
@@ -63,9 +63,9 @@
         "主题"
       ],
       "author": "Asumiv",
-      "repository": "Asumiv/NiceNCM-Examples",
+      "repository": "Asumiv/NiceNCM-Plugins",
       "release": {
-        "tag": "994543238d3e1998f56cd45219f03f89f2dfff89",
+        "tag": "2eda33fdc2ba22723941e5ee9e4b5ff0a07fa9a2",
         "asset": "ThemeDemo.zip",
         "sha256": "cd2c9b3d53a060636b1f422eb6a2db1991dd4224bc1c0ea87967af2276f08eb8",
         "size": 3780
@@ -85,9 +85,9 @@
         "正在播放"
       ],
       "author": "Asumiv",
-      "repository": "Asumiv/NiceNCM-Examples",
+      "repository": "Asumiv/NiceNCM-Plugins",
       "release": {
-        "tag": "994543238d3e1998f56cd45219f03f89f2dfff89",
+        "tag": "2eda33fdc2ba22723941e5ee9e4b5ff0a07fa9a2",
         "asset": "TrackPanel.zip",
         "sha256": "0ab4a8f7a5e79d0bae99c5803f94ccb5f0ab49888a8f3ffef773cc201768d63d",
         "size": 1239

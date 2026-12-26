@@ -34,6 +34,20 @@ class CatalogTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 validate(dict(self.p, **change), "Demo.json")
 
+    def test_example_requires_pinned_zip(self):
+        self.pack()
+        self.p["repository"] = "Asumiv/NiceNCM-Plugins"
+        release = self.p["release"]
+        release.update(tag="main", asset="Demo.zip")
+        with self.assertRaises(ValueError):
+            validate(self.p, "Demo.json")
+        release["tag"] = "a" * 40
+        self.assertEqual(validate(self.p, "Demo.json"),
+                         f"https://raw.githubusercontent.com/Asumiv/NiceNCM-Plugins/{release['tag']}/examples/packages/Demo.zip")
+        release["asset"] = "Other.zip"
+        with self.assertRaises(ValueError):
+            validate(self.p, "Demo.json")
+
     def test_bad_package(self):
         data = self.pack()
         with self.assertRaises(ValueError):

@@ -11,9 +11,9 @@
     "正在播放"
   ],
   "author": "Asumiv",
-  "repository": "Asumiv/NiceNCM-Examples",
+  "repository": "Asumiv/NiceNCM-Plugins",
   "release": {
-    "tag": "994543238d3e1998f56cd45219f03f89f2dfff89",
+    "tag": "2eda33fdc2ba22723941e5ee9e4b5ff0a07fa9a2",
     "asset": "TrackPanel.zip",
     "sha256": "0ab4a8f7a5e79d0bae99c5803f94ccb5f0ab49888a8f3ffef773cc201768d63d",
     "size": 1239

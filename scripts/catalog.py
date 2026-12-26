@@ -13,7 +13,7 @@ import zipfile
 from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
-EXAMPLES = "Asumiv/NiceNCM-Examples"
+EXAMPLES = "Asumiv/NiceNCM-Plugins"
 VERSION = r"(?:0|[1-9][0-9]{0,8})(?:\.(?:0|[1-9][0-9]{0,8})){2}"
 PART = r"[A-Za-z0-9][A-Za-z0-9._-]{0,95}"
 FILE = r"[A-Za-z0-9][A-Za-z0-9._-]{0,111}"
@@ -51,7 +51,7 @@ def validate(p, filename):
           type(r["size"]) is int and 0 < r["size"] <= MAX and matches(FILE + r"\.(zip|plugin)", r["asset"]), "release")
     if repo == EXAMPLES:
         check(matches("[a-f0-9]{40}", r["tag"]) and r["asset"] == slug + ".zip", "example commit")
-        return f'https://raw.githubusercontent.com/{repo}/{r["tag"]}/packages/{r["asset"]}'
+        return f'https://raw.githubusercontent.com/{repo}/{r["tag"]}/examples/packages/{r["asset"]}'
     check(matches(PART, r["tag"]), "tag")
     return f'https://github.com/{repo}/releases/download/{r["tag"]}/{r["asset"]}'
 
