@@ -41,4 +41,4 @@ node --test examples/test.mjs
 - [插件自检的权限说明](ApiDemo/README.md) · [第三方主题的安装方法](ThemeDemo/README.md)
 - [NiceNCM 宿主开发指南](https://github.com/Asumiv/NiceNCM/blob/main/docs/development.md) · [主项目插件指南](https://github.com/Asumiv/NiceNCM/blob/main/plugins/README.md)
 
-本目录中的示例遵循 [AGPL-3.0-only](LICENSE)。
+本目录中的示例遵循仓库根目录的 [MIT 许可证](../LICENSE)。

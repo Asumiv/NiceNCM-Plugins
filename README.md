@@ -6,7 +6,7 @@
 - **通过市场安装**　使用带「插件市场」的版本时，按 `Ctrl + Shift + P` 打开市场，搜索插件并确认安装或更新。到「插件管理」调整权限和设置。
 
 - [上架指南](CONTRIBUTING.md) · [插件列表](plugins/) · [客户端索引](index.json) · [官方示例与安装包](examples/) · [SDK 文档](examples/SDK.md)
-- 第三方插件由开发者在 GitHub Releases 分发。官方示例的源码、安装包和 [AGPL-3.0-only 许可证](examples/LICENSE) 位于本仓库的 `examples/` 目录。
+- 本仓库内的索引元数据、脚本、文档与官方示例采用 [MIT 许可证](LICENSE)。第三方插件由各自开发者在 GitHub Releases 分发，归属与授权以对应源仓库为准。
 - 插件与客户端页面共享执行环境。请检查来源和代码。SHA256 一致只表示下载内容与收录包一致。
 - 示例、下载或索引问题请在[插件仓库反馈](https://github.com/Asumiv/NiceNCM-Plugins/issues)，宿主加载或 SDK 问题请在[主仓库反馈](https://github.com/Asumiv/NiceNCM/issues)。请附上插件名、版本与复现方法，隐去账号信息、Cookie 或令牌。
 
